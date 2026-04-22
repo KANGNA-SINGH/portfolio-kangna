@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Kangna Singh, MCA student specializing in AI, machine learning, and web development.">
+  <meta name="keywords" content="Kangna Singh, portfolio, MCA, AI, machine learning, web development, Python, Java">
+  <meta name="author" content="Kangna Singh">
+  <title>Kangna Singh | MCA Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@300;400;500;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="trail"></div>
+
+  <div id="loader" aria-hidden="true">
+    <div class="loader-name">Kangna Singh</div>
+    <div class="loader-bar">
+      <div class="loader-fill"></div>
+    </div>
+  </div>
+
+  <nav id="nav" aria-label="Primary navigation">
+    <a href="#home" class="nav-brand">KS.</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:8px;">
+      <button class="theme-btn" id="themeBtn" type="button" title="Toggle theme" aria-label="Toggle theme">☀</button>
+      <button class="hamburger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-orb orb1"></div>
+        <div class="hero-orb orb2"></div>
+        <div class="hero-orb orb3"></div>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <p class="hero-label">Available for internships and entry-level roles</p>
+          <h1 class="hero-title">Kangna<br><span>Singh</span></h1>
+          <p class="hero-sub">MCA Student at Gautam Buddha University</p>
+          <p class="typing-line">
+            <span id="typing"></span>
+            <span class="typing-cursor">_</span>
+          </p>
+          <p class="contact-info-text" style="max-width:640px;margin-bottom:30px;">
+            I build practical AI and software projects with a strong interest in machine learning, problem solving, and clean user experiences. I am looking for opportunities where I can learn fast, contribute meaningfully, and grow with a strong team.
+          </p>
+          <div class="hero-btns">
+            <a href="Kangna_Singh_MCA_Summer-Internship.pdf" class="btn-primary" download>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <path d="M7 10l5 5 5-5"></path>
+                <path d="M12 15V3"></path>
+              </svg>
+              Download Resume
+            </a>
+            <a href="#projects" class="btn-outline">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M9 18l6-6-6-6"></path>
+              </svg>
+              View Projects
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div class="photo-card">
+            <div class="photo-ring" id="photoRing">
+              <div class="photo-inner">
+                <div class="photo-placeholder" id="photoPlaceholder">
+                  <div class="photo-initials">KS</div>
+                </div>
+                <img src="compressed_pic.jpg.jpeg" alt="Portrait of Kangna Singh" class="photo-avatar" id="photoImg" style="display:block;">
+              </div>
+            </div>
+            <div class="photo-badge badge1">AI and ML Enthusiast</div>
+            <div class="photo-badge badge2">Greater Noida, India</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="about">
+      <div class="section-wrap">
+        <p class="section-label reveal">01 / About</p>
+        <h2 class="section-title reveal">A focused learner with a builder’s <em>mindset</em></h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>I am currently pursuing my Master of Computer Applications at <strong>Gautam Buddha University</strong>, where I am strengthening my understanding of software development, machine learning, and intelligent systems.</p>
+            <p>Before that, I completed my BCA from <strong>BIT Mesra</strong> with <strong>84%</strong>, which gave me a solid academic base in programming, databases, and computer science fundamentals.</p>
+            <p>I enjoy building projects that combine logic and usability, whether that means solving real-world problems with machine learning or creating web interfaces that feel clear and professional.</p>
+            <p>My current goal is to join a team where I can contribute as an intern or fresher, gain industry exposure, and continue growing as a developer.</p>
+          </div>
+          <div class="stat-grid reveal">
+            <div class="stat-card">
+              <div class="stat-number">7.3</div>
+              <div class="stat-label">Current MCA CGPA</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">84%</div>
+              <div class="stat-label">BCA Score at BIT Mesra</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">3+</div>
+              <div class="stat-label">Academic Projects Built</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">5+</div>
+              <div class="stat-label">Core Technical Areas</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="education">
+      <div class="section-wrap">
+        <p class="section-label reveal">02 / Education</p>
+        <h2 class="section-title reveal">My academic <em>journey</em></h2>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-year">2023 - Present</div>
+              <div class="timeline-deg">Master of Computer Applications</div>
+              <div class="timeline-inst">Gautam Buddha University, Greater Noida</div>
+              <span class="timeline-grade">CGPA: 7.3</span>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-year">2020 - 2023</div>
+              <div class="timeline-deg">Bachelor of Computer Applications</div>
+              <div class="timeline-inst">Birla Institute of Technology, Mesra</div>
+              <span class="timeline-grade">Score: 84%</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="skills">
+      <div class="section-wrap">
+        <p class="section-label reveal">03 / Skills</p>
+        <h2 class="section-title reveal">Technical strengths I am actively <em>growing</em></h2>
+        <div class="skills-grid">
+          <article class="skill-category reveal">
+            <div class="skill-cat-icon" style="background:rgba(125,211,252,0.12);">PY</div>
+            <div class="skill-cat-name">Programming Languages</div>
+            <div class="skill-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">C</span>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>Python</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="85"></div></div>
+
+              <div class="skill-bar-label"><span>Java</span><span>70%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="70"></div></div>
+
+              <div class="skill-bar-label"><span>C</span><span>75%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="75"></div></div>
+            </div>
+          </article>
+
+          <article class="skill-category reveal">
+            <div class="skill-cat-icon" style="background:rgba(52,211,153,0.12);">WD</div>
+            <div class="skill-cat-name">Web Development</div>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>HTML and CSS</span><span>80%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="80"></div></div>
+
+              <div class="skill-bar-label"><span>JavaScript</span><span>65%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="65"></div></div>
+            </div>
+          </article>
+
+          <article class="skill-category reveal">
+            <div class="skill-cat-icon" style="background:rgba(245,158,11,0.12);">DB</div>
+            <div class="skill-cat-name">Databases</div>
+            <div class="skill-tags">
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">SQL</span>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>MySQL</span><span>78%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="78"></div></div>
+
+              <div class="skill-bar-label"><span>Query Writing</span><span>74%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="74"></div></div>
+            </div>
+          </article>
+
+          <article class="skill-category reveal">
+            <div class="skill-cat-icon" style="background:rgba(251,113,133,0.12);">AI</div>
+            <div class="skill-cat-name">AI and Machine Learning</div>
+            <div class="skill-tags">
+              <span class="skill-tag">Scikit-learn</span>
+              <span class="skill-tag">OpenCV</span>
+              <span class="skill-tag">Pandas</span>
+              <span class="skill-tag">NumPy</span>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>ML Fundamentals</span><span>70%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="70"></div></div>
+
+              <div class="skill-bar-label"><span>Computer Vision Basics</span><span>68%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="68"></div></div>
+            </div>
+          </article>
+
+          <article class="skill-category reveal">
+            <div class="skill-cat-icon" style="background:rgba(168,85,247,0.12);">TL</div>
+            <div class="skill-cat-name">Tools and Workflow</div>
+            <div class="skill-tags">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">Linux</span>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>Git and GitHub</span><span>75%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="75"></div></div>
+
+              <div class="skill-bar-label"><span>Development Workflow</span><span>72%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="72"></div></div>
+            </div>
+          </article>
+
+          <article class="skill-category reveal">
+            <div class="skill-cat-icon" style="background:rgba(14,165,233,0.12);">CS</div>
+            <div class="skill-cat-name">Core Concepts</div>
+            <div class="skill-tags">
+              <span class="skill-tag">OOP</span>
+              <span class="skill-tag">DBMS</span>
+              <span class="skill-tag">Data Structures</span>
+              <span class="skill-tag">Problem Solving</span>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>Problem Solving</span><span>76%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="76"></div></div>
+
+              <div class="skill-bar-label"><span>Computer Science Fundamentals</span><span>79%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="79"></div></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="projects">
+      <div class="section-wrap">
+        <p class="section-label reveal">04 / Projects</p>
+        <h2 class="section-title reveal">Selected work that reflects my <em>interests</em></h2>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-media project-media-face" aria-hidden="true">
+              <div class="project-media-overlay">
+                <span class="project-media-chip">Computer Vision</span>
+                <span class="project-media-chip">Attendance AI</span>
+              </div>
+              <div class="project-media-screen">
+                <div class="project-face-grid">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="project-face-card">
+                  <div class="face-avatar"></div>
+                  <div class="face-lines">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <span class="project-num">01</span>
+            <span class="project-icon">FR</span>
+            <h3 class="project-title">Face Recognition Attendance System</h3>
+            <p class="project-desc">A real-time attendance solution that uses facial recognition to automate presence tracking, reduce proxy attendance, and organize records more efficiently.</p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">OpenCV</span>
+              <span class="project-tag">MySQL</span>
+              <span class="project-tag">Computer Vision</span>
+            </div>
+            <a href="https://github.com/kangnasingh" target="_blank" rel="noreferrer" class="project-link">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.373 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.565 21.798 24 17.302 24 12c0-6.627-5.373-12-12-12z"></path>
+              </svg>
+              View on GitHub
+            </a>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media project-media-library" aria-hidden="true">
+              <div class="project-media-overlay">
+                <span class="project-media-chip">Java</span>
+                <span class="project-media-chip">Library System</span>
+              </div>
+              <div class="library-shelves">
+                <div class="library-book book-a"></div>
+                <div class="library-book book-b"></div>
+                <div class="library-book book-c"></div>
+                <div class="library-book book-d"></div>
+                <div class="library-panel">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+            </div>
+            <span class="project-num">02</span>
+            <span class="project-icon">LM</span>
+            <h3 class="project-title">Library Management System</h3>
+            <p class="project-desc">A database-driven application for handling books, issue and return workflows, member records, and fine management through a structured back-end process.</p>
+            <div class="project-tags">
+              <span class="project-tag">Java</span>
+              <span class="project-tag">MySQL</span>
+              <span class="project-tag">JDBC</span>
+              <span class="project-tag">SQL</span>
+            </div>
+            <a href="https://github.com/kangnasingh" target="_blank" rel="noreferrer" class="project-link">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.373 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.565 21.798 24 17.302 24 12c0-6.627-5.373-12-12-12z"></path>
+              </svg>
+              View on GitHub
+            </a>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media project-media-fraud" aria-hidden="true">
+              <div class="project-media-overlay">
+                <span class="project-media-chip">ML Model</span>
+                <span class="project-media-chip">Fraud Detection</span>
+              </div>
+              <div class="fraud-chart">
+                <div class="fraud-grid"></div>
+                <div class="fraud-line"></div>
+                <div class="fraud-alert">Alert</div>
+              </div>
+            </div>
+            <span class="project-num">03</span>
+            <span class="project-icon">FD</span>
+            <h3 class="project-title">AI Fraud Detection System</h3>
+            <p class="project-desc">A machine learning project focused on identifying suspicious transactions using anomaly detection and pattern analysis for improved fraud screening.</p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Scikit-learn</span>
+              <span class="project-tag">Pandas</span>
+              <span class="project-tag">Machine Learning</span>
+            </div>
+            <a href="https://github.com/kangnasingh" target="_blank" rel="noreferrer" class="project-link">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.373 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.565 21.798 24 17.302 24 12c0-6.627-5.373-12-12-12z"></path>
+              </svg>
+              View on GitHub
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="certifications">
+      <div class="section-wrap">
+        <p class="section-label reveal">05 / Certifications</p>
+        <h2 class="section-title reveal">Courses and credentials supporting my <em>growth</em></h2>
+        <div class="cert-grid">
+          <article class="cert-card reveal">
+            <div class="cert-icon" style="background:rgba(125,211,252,0.12);">01</div>
+            <div>
+              <div class="cert-name">Python for Everybody</div>
+              <div class="cert-issuer">Coursera / University of Michigan</div>
+            </div>
+          </article>
+          <article class="cert-card reveal">
+            <div class="cert-icon" style="background:rgba(52,211,153,0.12);">02</div>
+            <div>
+              <div class="cert-name">Machine Learning Fundamentals</div>
+              <div class="cert-issuer">Add your verified certificate provider here</div>
+            </div>
+          </article>
+          <article class="cert-card reveal">
+            <div class="cert-icon" style="background:rgba(245,158,11,0.12);">03</div>
+            <div>
+              <div class="cert-name">SQL for Data Analysis</div>
+              <div class="cert-issuer">Add your verified certificate provider here</div>
+            </div>
+          </article>
+          <article class="cert-card reveal">
+            <div class="cert-icon" style="background:rgba(251,113,133,0.12);">04</div>
+            <div>
+              <div class="cert-name">Web Development Essentials</div>
+              <div class="cert-issuer">Add your verified certificate provider here</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="contact">
+      <div class="section-wrap">
+        <p class="section-label reveal">06 / Contact</p>
+        <h2 class="section-title reveal">Let’s build something <em>meaningful</em></h2>
+        <div class="contact-wrap">
+          <div class="reveal">
+            <p class="contact-info-text">I am currently open to internships, entry-level roles, and project-based opportunities. If you think my profile could be a fit for your team, I would be happy to connect.</p>
+
+            <div class="contact-links">
+              <a href="mailto:kangnasingh4321@gmail.com" class="contact-link">
+                <div class="contact-link-icon" style="background:rgba(125,211,252,0.12);">EM</div>
+                <div class="contact-link-text">
+                  <div class="contact-link-label">Email</div>
+                  <div class="contact-link-value">kangnasingh4321@gmail.com</div>
+                </div>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="M12 5l7 7-7 7"></path>
+                </svg>
+              </a>
+
+              <a href="https://linkedin.com/in/kangna-singh" target="_blank" rel="noreferrer" class="contact-link">
+                <div class="contact-link-icon" style="background:rgba(52,211,153,0.12);">LI</div>
+                <div class="contact-link-text">
+                  <div class="contact-link-label">LinkedIn</div>
+                  <div class="contact-link-value">linkedin.com/in/kangna-singh</div>
+                </div>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="M12 5l7 7-7 7"></path>
+                </svg>
+              </a>
+
+              <a href="https://github.com/kangnasingh" target="_blank" rel="noreferrer" class="contact-link">
+                <div class="contact-link-icon" style="background:rgba(245,158,11,0.12);">GH</div>
+                <div class="contact-link-text">
+                  <div class="contact-link-label">GitHub</div>
+                  <div class="contact-link-value">github.com/kangnasingh</div>
+                </div>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="M12 5l7 7-7 7"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form reveal">
+            <h3 style="font-size:1.15rem;font-weight:600;margin-bottom:20px;color:var(--text);">Send a message</h3>
+
+            <div class="form-group">
+              <label class="form-label" for="fname">Your Name</label>
+              <input type="text" class="form-input" placeholder="Recruiter or Hiring Manager" id="fname">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="femail">Email Address</label>
+              <input type="email" class="form-input" placeholder="your@company.com" id="femail">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="fmsg">Message</label>
+              <textarea class="form-textarea" placeholder="Hi Kangna, I would like to discuss an opportunity with you." id="fmsg"></textarea>
+            </div>
+
+            <button class="form-submit" type="button" onclick="submitForm()">Send Message</button>
+            <div class="form-msg" id="formMsg"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">Kangna Singh</div>
+    <div class="footer-text">MCA Student | AI and ML Enthusiast | Greater Noida, India</div>
+    <div class="footer-social">
+      <a href="mailto:kangnasingh4321@gmail.com" class="social-btn" title="Email" aria-label="Email">✉</a>
+      <a href="https://linkedin.com/in/kangna-singh" target="_blank" rel="noreferrer" class="social-btn" title="LinkedIn" aria-label="LinkedIn">in</a>
+      <a href="https://github.com/kangnasingh" target="_blank" rel="noreferrer" class="social-btn" title="GitHub" aria-label="GitHub">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 0C5.373 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.565 21.798 24 17.302 24 12c0-6.627-5.373-12-12-12z"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <a href="#home" id="back-top" title="Back to top" aria-label="Back to top">↑</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
